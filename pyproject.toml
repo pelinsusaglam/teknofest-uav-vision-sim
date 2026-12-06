@@ -1,0 +1,12 @@
+[project]
+name = "teknofest-uav-vision-sim"
+version = "1.0.0"
+description = "Server-client simulation environment for aerial object detection, landing zone safety evaluation, and visual translation estimation (Teknofest AI in Transportation)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"
